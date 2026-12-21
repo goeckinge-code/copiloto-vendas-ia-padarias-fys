@@ -1,0 +1,7 @@
+padaria,fluxo_diario,vende_almoco_lanche,geladeira_com_espaco,procura_zero,ja_vende_fys
+Padaria Sol da Manhã,600,sim,sim,sim,nao
+Pão & Prosa,350,sim,nao,sim,nao
+Padoca da Esquina,150,nao,sim,nao,nao
+Empório Trigo Bom,450,sim,sim,nao,nao
+Panificadora Dois Irmãos,250,nao,nao,nao,nao
+Padaria Estação,700,sim,sim,sim,sim
